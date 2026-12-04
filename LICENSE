@@ -1,0 +1,53 @@
+MIT License
+
+Copyright (c) 2026
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+ATTRIBUTION NOTICES
+
+Diátaxis Framework
+------------------
+The Diátaxis-related skills in this repository are derived from the Diátaxis
+documentation framework by Daniele Procida, available at https://diataxis.fr.
+Diátaxis is published under the Creative Commons Attribution-ShareAlike 4.0
+International License (CC-BY-SA 4.0).
+
+Per the ShareAlike requirement, derivative works based on Diátaxis concepts
+should maintain attribution and use compatible licensing. The paraphrased
+content in these skills is shared under MIT, which is more permissive; users
+redistributing Diátaxis-derived portions should ensure compliance with
+CC-BY-SA 4.0.
+
+ASD-STE100 Simplified Technical English
+---------------------------------------
+ASD-STE100 Simplified Technical English is a copyrighted standard and
+registered trademark owned by ASD (Aerospace, Security and Defence Industries
+Association of Europe), Brussels, Belgium. European Union Trade Mark No.
+017966390.
+
+The STE-related skills in this repository describe publicly known writing
+rules in paraphrased form and use original examples. They do not reproduce
+the ASD-STE100 controlled dictionary or specification text.
+
+For the authoritative specification, contact the Simplified Technical English
+Maintenance Group (STEMG) at stemg@asd-ste100.org or visit
+https://www.asd-ste100.org/.
